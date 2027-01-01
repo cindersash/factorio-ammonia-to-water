@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 12. 31. 2026
+  Compatibility:
+    - Updated for Factorio 2.1.
+    - Replaced the removed chemistry-or-cryogenics recipe category with chemistry and cryogenics.
+    - Added the Space Age dependency required by the Aquilo recipe unlock.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.1
 Date: 05. 04. 2025
   Bugfixes:
